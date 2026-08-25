@@ -1,0 +1,7 @@
+streamlit>=1.45,<2
+protobuf>=4.25,<7
+pandas>=2.2,<3
+numpy>=2,<3
+plotly>=6,<7
+openpyxl>=3.1,<4
+xlrd>=2,<3
